@@ -2,9 +2,11 @@
 
 # Hey, I'm Ignacio
 
-**AI Engineer • LLM Systems & Agentic Workflows Engineer | Python, FastAPI, Django, Next.js, MCP · Argentina**
+**AI Engineer · LLM Systems & Agentic Workflows Engineer**
 
-Building SaaS products, business tools, and AI-powered applications.
+Python · FastAPI · Django · Next.js · MCP
+
+Based in Argentina. Building AI-powered products and connecting language models with business tools and workflows.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-c084fc?style=flat&logo=googlechrome&logoColor=161122)](https://ignacioaristegui.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2563eb?style=flat&logoColor=white)](https://www.linkedin.com/in/ignacio-aristegui-6635b4270/)
@@ -14,11 +16,12 @@ Building SaaS products, business tools, and AI-powered applications.
 
 ## A little about me
 
-I'm a software developer who enjoys taking products from an idea to production — from APIs and data models to the interfaces people use every day.
+I'm an AI and full-stack engineer focused on LLM systems, agentic workflows, and practical AI integrations. I enjoy taking products from an idea to production — from Python APIs and data models to the interfaces people use every day.
 
 - Currently building full-stack applications at **Dowl** with FastAPI, Next.js, and Azure.
 - Studying Computer Science at **Universidad Nacional de La Plata**.
-- Working on SaaS products, workflow automation, and practical AI integrations.
+- Working on LLM-powered assistants, agentic workflows, and SaaS products.
+- Using **MCP (Model Context Protocol)** to connect AI tools with external systems.
 - Spanish (native) · English (B2).
 
 ## Some things I'm building
@@ -39,6 +42,10 @@ Save the last seconds of your gameplay with a hotkey, then trim and organize you
 More about my work, experience, and projects — with a little pixel-art atmosphere.
 
 ## My stack
+
+**AI & agentic systems**
+
+![LLM Systems](https://img.shields.io/badge/LLM%20Systems-c084fc?style=flat) ![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-a855f7?style=flat) ![MCP](https://img.shields.io/badge/MCP-7c3aed?style=flat) ![Groq](https://img.shields.io/badge/Groq-412991?style=flat)
 
 **Languages**
 
