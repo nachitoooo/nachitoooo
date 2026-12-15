@@ -1,56 +1,60 @@
 <div align="center">
 
-# 👋 Hey, I'm Ignacio
+# Hey, I'm Ignacio
 
-**Full-stack developer · Argentina 🇦🇷**
+**Full-stack developer · Argentina**
 
 Building SaaS products, business tools, and AI-powered applications.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-c084fc?style=for-the-badge&logo=googlechrome&logoColor=161122)](https://ignacioaristegui.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563eb?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/ignacio-aristegui-6635b4270/)
-[![Email](https://img.shields.io/badge/Email-2c9080?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ignacioaristegui025@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-c084fc?style=flat&logo=googlechrome&logoColor=161122)](https://ignacioaristegui.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563eb?style=flat&logoColor=white)](https://www.linkedin.com/in/ignacio-aristegui-6635b4270/)
+[![Email](https://img.shields.io/badge/Email-2c9080?style=flat&logo=gmail&logoColor=white)](mailto:ignacioaristegui025@gmail.com)
 
 </div>
 
-## ☕ A little about me
+## A little about me
 
 I'm a software developer who enjoys taking products from an idea to production — from APIs and data models to the interfaces people use every day.
 
-- 💻 Currently building full-stack applications at **Dowl** with FastAPI, Next.js, and Azure.
-- 🎓 Studying Computer Science at **Universidad Nacional de La Plata**.
-- 🛠️ Working on SaaS products, workflow automation, and practical AI integrations.
-- 🌎 Spanish (native) · English (B2).
+- Currently building full-stack applications at **Dowl** with FastAPI, Next.js, and Azure.
+- Studying Computer Science at **Universidad Nacional de La Plata**.
+- Working on SaaS products, workflow automation, and practical AI integrations.
+- Spanish (native) · English (B2).
 
-## ✨ Some things I'm building
+## Some things I'm building
 
-🚗 **[HonyCars](https://honycars.com/probar)**  
+**[HonyCars](https://honycars.com/probar)**  
 AI-powered CRM for car dealerships. Brings leads, conversations, inventory, and sales into one place. A multi-tenant SaaS I designed and built end to end.  
 `FastAPI` `Next.js` `PostgreSQL` `Redis` `Docker` `Groq AI`
 
-💬 **[HonyDesk](https://app.honydesk.com/probar)** · In development  
+**[HonyDesk](https://app.honydesk.com/probar)** · In development  
 A unified inbox for WhatsApp, Instagram, Mercado Libre, and email, with an AI assistant that uses each company's own data to help answer customers.  
 `FastAPI` `Next.js` `PostgreSQL` `Redis` `AI`
 
-🎬 **[Clipforge](https://github.com/nachitoooo/clipforge)** · Open source  
+**[Clipforge](https://github.com/nachitoooo/clipforge)** · Open source  
 Save the last seconds of your gameplay with a hotkey, then trim and organize your clips. Built for Windows and macOS.  
 `Rust` `Tauri`
 
-🌙 **[My little corner of the internet](https://ignacioaristegui.com/)**  
+**[My little corner of the internet](https://ignacioaristegui.com/)**  
 More about my work, experience, and projects — with a little pixel-art atmosphere.
 
-## 🌱 My stack
+## My stack
 
 **Languages**
 
-[![Languages](https://skillicons.dev/icons?i=python,ts,js&theme=dark)](https://ignacioaristegui.com/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-B59F00?style=flat&logo=javascript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=&logoColor=white)
 
 **Frameworks & libraries**
 
-[![Frameworks](https://skillicons.dev/icons?i=fastapi,django,react,nextjs,tailwind&theme=dark)](https://ignacioaristegui.com/)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat&logo=tauri&logoColor=white)
 
-**Data, cloud & tools**
+**Software**
 
-[![Tools](https://skillicons.dev/icons?i=postgres,redis,docker,azure,git&theme=dark)](https://ignacioaristegui.com/)
+![Terminal](https://img.shields.io/badge/Terminal-241F31?style=flat&logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+**Data & cloud**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=&logoColor=white)
 
 ---
 
