@@ -56,6 +56,15 @@ More about my work, experience, and projects — with a little pixel-art atmosph
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=&logoColor=white)
 
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat&logo=digitalocean&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
+
+## GitHub stats
+
+<p align="center">
+  <img height="165" alt="Ignacio's GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=nachitoooo&amp;show_icons=true&amp;hide_border=true&amp;bg_color=161122&amp;title_color=c084fc&amp;icon_color=c084fc&amp;text_color=e2d9f3" />
+  <img height="165" alt="Most used languages in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nachitoooo&amp;layout=compact&amp;hide_border=true&amp;bg_color=161122&amp;title_color=c084fc&amp;text_color=e2d9f3" />
+</p>
+
 ---
 
 Have something in mind? [Let's talk.](mailto:ignacioaristegui025@gmail.com)
