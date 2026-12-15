@@ -2,7 +2,7 @@
 
 # Hey, I'm Ignacio
 
-**Full-stack developer · Argentina**
+**AI Engineer • LLM Systems & Agentic Workflows Engineer | Python, FastAPI, Django, Next.js, MCP · Argentina**
 
 Building SaaS products, business tools, and AI-powered applications.
 
